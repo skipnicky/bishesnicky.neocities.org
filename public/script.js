@@ -1,35 +1,46 @@
 document.addEventListener("DOMContentLoaded", () => {
-    let slideIndex = 1; 
-    showSlides(slideIndex);
+    const slides = document.getElementsByClassName("mySlides");
+    const dots = document.getElementsByClassName("dot");
+    if (slides.length === 0) return;
 
-    // Next/previous controls
-    function plusSlides(n) {
-        showSlides(slideIndex += n);
-    }
+    let slideIndex = 0;
 
-    // Thumbnail image controls
-    function currentSlide(n) {
-        showSlides(slideIndex = n);
-    }
+    function showSlide(index) {
+        slideIndex = (index + slides.length) % slides.length;
 
-    function showSlides(n) {
-        let i;
-        let slides = document.getElementsByClassName("mySlides");
-        let dots = document.getElementsByClassName("dot");
-        if (slides.length === 0) return;
-        if (n > slides.length) {slideIndex = 1}
-        if (n < 1) {slideIndex = slides.length}
-        
-        for (i = 0; i < slides.length; i++) {
-        slides[i].style.display = "none";  
+        for (let i = 0; i < slides.length; i++) {
+            slides[i].style.display = i === slideIndex ? "block" : "none";
         }
 
-        for (i = 0; i < dots.length; i++) {
-            dots[i].className = dots[i].className.replace(" active", "");
+        for (let i = 0; i < dots.length; i++) {
+            dots[i].classList.toggle("active", i === slideIndex);
         }
-
-        slides[slideIndex-1].style.display = "block";
-        if (dots[slideIndex-1]) dots[slideIndex-1].className += " active";
     }
+
+    const previous = document.querySelector(".prev");
+    const next = document.querySelector(".next");
+
+    if (previous) {
+        previous.addEventListener("click", (event) => {
+            event.preventDefault();
+            showSlide(slideIndex - 1);
+        });
+    }
+
+    if (next) {
+        next.addEventListener("click", (event) => {
+            event.preventDefault();
+            showSlide(slideIndex + 1);
+        });
+    }
+
+    for (let i = 0; i < dots.length; i++) {
+        dots[i].addEventListener("click", (event) => {
+            event.preventDefault();
+            showSlide(i);
+        });
+    }
+
+    showSlide(slideIndex);
 });
 

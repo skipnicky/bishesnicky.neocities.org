@@ -16,7 +16,7 @@
               {% for item in site.navigation %}
               <a href="{{ item.url }}">
                 <button type="button"{% if item.key == activeNav %} class="selected"{% endif %}>
-                  <strong>{{ item.label }}</strong>
+                  {{ item.label }}
                 </button>
               </a>
               {% endfor %}

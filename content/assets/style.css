@@ -180,6 +180,7 @@ comp {
     margin: 0;
     font-size: 20px;
     font-family: 'Courier New', monospace;
+    font-weight: bold;
     border: medium outset #16B800 ;
     cursor: pointer;
 }
@@ -384,10 +385,12 @@ strong {
     width: auto;
     padding: 16px;
     margin-top: -22px;
+    background: transparent;
+    border: 0;
     color: #2DE32D;
     font-weight: bold;
     font-size: 18px;
-    text-decoration: none;
+    font-family: inherit;
     transition: 0.6s ease;
     border-radius: 0 3px 3px 0;
     user-select: none; 
@@ -429,7 +432,6 @@ strong {
     left: 0;
     width: 100%;
     text-align: center;
-    text-decoration: none;
 }
 
 /* the dots/bullets/indicators */
