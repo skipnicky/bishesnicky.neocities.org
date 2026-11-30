@@ -5,7 +5,7 @@ module.exports = function (eleventyConfig) {
     eleventyConfig.setUseGitIgnore(false);
     eleventyConfig.addGlobalData("permalink", "{{ page.filePathStem }}.html");
     eleventyConfig.addPassthroughCopy({ "content/assets": "." });
-    eleventyConfig.setTemplateFormats(["html", "njk", "txt", "xml"]);
+    eleventyConfig.setTemplateFormats(["html", "njk", "txt", "xml", "css", "js", "json"]);
 
     eleventyConfig.addTransform("htmlmin", async function (content) {
         if ((this.page.outputPath || "").endsWith(".html")) {
