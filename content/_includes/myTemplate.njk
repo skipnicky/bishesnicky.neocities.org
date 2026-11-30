@@ -1,20 +1,33 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>{{ title }}</title>
-    <script src="{{ nesting }}main.js"></script>
-    <meta content="text/html;charset=utf-8" http-equiv="Content-Type" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="{{ nesting }}favicon.ico" rel="icon" type="image/x-icon" />
+    <title>{{ title }}</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+    <script src="/script.js" defer></script>
   </head>
   <body class="{{ bodyClass }}">
-    <header>Header</header>
-    <main>
-      {{ content | safe }}
-    </main>
-    <footer>Footer</footer>
+    <div id="container">
+      <div id="flex">
+        <main>
+          <div id="nav">
+            <p>
+              {% for item in site.navigation %}
+              <a href="{{ item.url }}">
+                <button type="button"{% if item.key == activeNav %} class="selected"{% endif %}>
+                  <b>{{ item.label }}</b>
+                </button>
+              </a>
+              {% endfor %}
+            </p>
+          </div>
+          {{ content | safe }}
+        </main>
+      </div>
+      <footer id="footer">
+        <p>&copy; 2026 Lily Inskip-Shesnicky</p>
+      </footer>
+    </div>
   </body>
 </html>

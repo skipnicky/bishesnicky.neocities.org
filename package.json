@@ -13,9 +13,11 @@
   "license": "ISC",
   "author": "Lily Inskip-Shesnicky",
   "type": "commonjs",
-  "main": "script.js",
+  "main": "content/assets/script.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "eleventy --serve",
+    "build": "eleventy"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8"
