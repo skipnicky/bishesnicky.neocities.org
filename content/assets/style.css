@@ -387,6 +387,7 @@ strong {
     color: #2DE32D;
     font-weight: bold;
     font-size: 18px;
+    text-decoration: none;
     transition: 0.6s ease;
     border-radius: 0 3px 3px 0;
     user-select: none; 
@@ -428,6 +429,7 @@ strong {
     left: 0;
     width: 100%;
     text-align: center;
+    text-decoration: none;
 }
 
 /* the dots/bullets/indicators */
