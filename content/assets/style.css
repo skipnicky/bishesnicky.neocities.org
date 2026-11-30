@@ -144,15 +144,13 @@ comp {
     cursor: pointer;
 }
 
-#nav button:hover {
+#nav button:hover,
+#nav .selected {
     background-color: #72FF2B;
     color: #031603;
 }
 
-#nav .selected,
-#nav .selected:hover {
-    background-color: #72FF2B;
-    color: #031603;
+#nav .selected {
     border-style: inset;
 }
 
@@ -267,13 +265,21 @@ h3 {
 
 h4 {
     color: #FFFFFF;
-    margin: 0 0 2rem 0;
+    margin: 0 0 30px;
     line-height: 32px; /* within paragraph */
-    margin-bottom: 30px; /* between paragraphs */
 }
 
 h1 {
     font-size: 25px;
+}
+
+.resume-page h1,
+.resume-page h2,
+.resume-page h3,
+.resume-page h4,
+.resume-page h5,
+.resume-page h6 {
+    font-size: revert;
 }
 
 p {
@@ -283,9 +289,8 @@ p {
 
 dl {
     color: #FFFFFF;
-    margin: 0 0 2rem 0;
+    margin: 0 0 30px;
     line-height: 32px; /* within paragraph */
-    margin-bottom: 30px; /* between paragraphs */
 }
 
 strong {
@@ -431,7 +436,7 @@ strong {
 
 .specs h4 {
     color: #6FFF5C;
-    margin: 0 0 5px 0;
+    margin: 0 0 5px;
     line-height: 1.3;
 }
 
@@ -453,7 +458,7 @@ strong {
 }
 
 .specs ul {
-    margin: 10px 0 15px 0;
+    margin: 10px 0 15px;
     padding-left: 25px;
 }
 
@@ -467,10 +472,6 @@ strong {
 
 .entry:last-child {
     margin-bottom: 0;
-}
-
-h2 {
-    font-family: Courier;
 }
 
 
