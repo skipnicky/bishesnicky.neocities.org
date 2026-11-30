@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{{ title }}</title>
-    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
-    <script src="/script.js" defer></script>
+    <link href="/style.css{{ nocache }}" rel="stylesheet" type="text/css" media="all" />
+    <script src="/script.js{{ nocache }}" defer></script>
   </head>
   <body class="{{ bodyClass }}">
     <div id="container">
@@ -16,7 +16,7 @@
               {% for item in site.navigation %}
               <a href="{{ item.url }}">
                 <button type="button"{% if item.key == activeNav %} class="selected"{% endif %}>
-                  <b>{{ item.label }}</b>
+                  <strong>{{ item.label }}</strong>
                 </button>
               </a>
               {% endfor %}
