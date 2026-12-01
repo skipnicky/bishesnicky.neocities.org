@@ -1,8 +1,8 @@
 /* VARIABLES */
 :root {
     --header-image: url('bg/pink060big.png');
-    --body-bg-image: url('bg/lights.jpg');
-    --comp-body-bg-image: url('bg/lights.jpg');
+    --body-bg-image: url('photos/bg.jpg');
+    --comp-body-bg-image: url('photos/bg.jpg');
 
     /* colors */
     --content: #39C31E;
@@ -282,6 +282,7 @@ h1 {
     font-size: revert;
 }
 
+
 p {
     color: #FFFFFF;
     margin: 0 0 2rem 0;
@@ -472,6 +473,18 @@ strong {
 
 .entry:last-child {
     margin-bottom: 0;
+}
+
+#poem { 
+	margin: auto;
+	padding: 20px 0;
+	text-align: left;
+	width: 390px;
+	}
+
+.poem h1, h2 {
+    font-weight: normal;
+	text-align: left;
 }
 
 
