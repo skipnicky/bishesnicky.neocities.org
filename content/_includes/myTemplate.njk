@@ -22,7 +22,8 @@
               {% endfor %}
             </p>
           </div>
-          {{ content | safe }}
+          {# Lets specialized layouts extend or replace the page content. #}
+          {% block content %}{{ content | safe }}{% endblock %}
         </main>
       </div>
       <footer id="footer">

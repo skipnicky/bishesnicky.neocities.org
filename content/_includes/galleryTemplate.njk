@@ -1,0 +1,11 @@
+{% extends "myTemplate.njk" %}
+
+{% block content %}
+  {{ super() }}
+  {# Use the collection's folderName front matter to select its photo entries. #}
+    {% for photo in photos[folderName] %}
+      <a href="{{ photo.url }}">
+        <img src="{{ photo.image }}" width="30.9%" alt="{{ photo.alt }}" />
+      </a>
+    {% endfor %}
+{% endblock %}
