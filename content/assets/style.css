@@ -323,6 +323,10 @@ strong {
     max-width: auto;
 }
 
+.photo-link {
+    text-decoration: none;
+}
+
 /* SLIDESHOW CONTAINER */ 
 .slideshow-container {
     width: 40%;
@@ -475,30 +479,59 @@ strong {
     margin-bottom: 0;
 }
 
-#poem { 
+.fade { 
 	margin: auto;
 	padding: 20px 0;
 	text-align: left;
 	width: 390px;
 	}
 
-#poem h1 {
-    font-size: 34px;
-	line-height: 1.2;
-	margin-bottom: 10px;
+.poem {
+    width: 375px;
+    margin: auto;
+    /*padding: 10px 0;*/
+    font-family: Baskerville;
+    font-size: 14px;
     text-align: left;
+    color: #FFFFFF;
 }
 
-#poem h2 {
-    color: #c6f8c1;
-	font-size: 18px;
-	font-style: italic;
-	margin-bottom: 30px;
+.poem p {
+    margin-bottom: 15px;
+    line-height: 1.45em;
+}
+.poem h1, .poem h2 {
+   font-family: Baskerville;
+  font-weight: normal;
+  text-align: center;
 }
 
-#poem p{
-    line-height: 1.5;
-	margin-bottom: 15px;
+.poem h1 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.poem h2+p:first-letter {
+  float: left;
+  font-size: 40px;
+  margin: 12px 5px 0px 0px;
+}
+
+.poem p:last-child {
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+}
+
+.poem li:first-child::first-letter
+{
+  font-size:26px;
+  font-style:italic;
+  padding-right:3px;
+}
+
+.poem li:not(:first-child)
+{
+  margin-left: 26px;
 }
 
 /* so you wanna change the width of your page?
