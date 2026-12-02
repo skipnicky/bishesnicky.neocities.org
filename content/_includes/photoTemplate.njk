@@ -1,0 +1,17 @@
+{% extends "myTemplate.njk" %}
+
+{% block content %}
+{{ super() }}
+{% for photo in photos[folderName] %}
+  {% if photo.id == photoId %}
+    <img src="{{ photo.fullImage }}" width="70%" alt="{{ photo.alt }}" />
+  {% endif %}
+{% endfor %}
+<div class="specs">
+    <ul>
+        <li>Year: {{photoYear}}</li>
+        <li>Camera: {{photoCamera}}</li>
+        <li>Lens: {{photoLens}}</li>
+    </ul>
+</div>
+{% endblock %}
