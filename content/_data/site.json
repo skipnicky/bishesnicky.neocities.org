@@ -4,6 +4,7 @@
     { "key": "resume", "label": "RESUME", "url": "/resume.html" },
     { "key": "photography", "label": "PHOTOGRAPHY", "url": "/photography.html" },
     { "key": "film", "label": "FILM", "url": "/film.html" },
-    { "key": "writing", "label": "WRITING", "url": "/writing.html" }
+    { "key": "writing", "label": "WRITING", "url": "/writing.html" },
+    { "key": "code", "label": "CODE", "url": "/code.html" }
   ]
 }
