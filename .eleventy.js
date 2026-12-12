@@ -6,6 +6,8 @@ module.exports = function (eleventyConfig) {
     eleventyConfig.addGlobalData("permalink", "{{ page.filePathStem }}.html");
     eleventyConfig.addPassthroughCopy({ "content/assets": "." });
     eleventyConfig.addPassthroughCopy("content/photos/**/*.jpg");
+    eleventyConfig.addPassthroughCopy("content/photos/**/*.png");
+    eleventyConfig.addPassthroughCopy("content/photos/**/*.gif");
     eleventyConfig.setTemplateFormats(["html", "njk", "txt", "xml", "css", "js", "json"]);
 
     eleventyConfig.addTransform("htmlmin", async function (content) {
