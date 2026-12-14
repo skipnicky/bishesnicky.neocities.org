@@ -490,6 +490,12 @@ strong {
     margin-bottom: 8px;
 }
 
+.specs pre {
+    max-width: 100%;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
 .entry {
     margin-bottom: 20px;
 }
