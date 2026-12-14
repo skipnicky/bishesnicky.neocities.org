@@ -534,6 +534,12 @@ strong {
   margin-left: 26px;
 }
 
+.zoom img:hover{
+    scale: 2;
+    z-index: 3;
+    position: relative;
+}
+
 /* so you wanna change the width of your page?
    by default, the container width is 900px.
    in order to keep things responsive, take your new height,
