@@ -44,5 +44,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
         showSlide(slideIndex);
     });
+
+    const tabTitle = document.title;
+    if (tabTitle != "Billy's Portfolio") {
+        document.title = tabTitle + " | Billy's Portfolio";
+    }
 });
 
